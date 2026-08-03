@@ -1,5 +1,5 @@
 body {
-  background-color: #f9e8a2;
+  background-color: #A5D6A7;
 }
 .main {
   width: 40%;
@@ -31,8 +31,8 @@ h3 {
 
 @media (max-width:768) {
   .main {
-  width: 60%;
-  height: 50vh;
+  width: 80%;
+  height: 30vh;
   box-shadow: 3px 3px 20px black;
   background-color: #ffff;
   border-radius: 20px;
