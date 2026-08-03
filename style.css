@@ -29,7 +29,7 @@ h3 {
   word-spacing: 25px;
 }
 
-@media (max-width:768) {
+@media (max-width:360) {
   .main {
   width: 80%;
   height: 30vh;
