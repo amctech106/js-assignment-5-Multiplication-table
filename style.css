@@ -37,9 +37,14 @@ h3 {
     width: 100%;
   }
 
+  h1{
+    font-size: smaller;
+    text-align: center;
+  }
+
   .main {
     width: 80%;
-    height: 30vh;
+    height: 60vh;
     box-shadow: 3px 3px 20px black;
     background-color: #ffff;
     border-radius: 20px;
