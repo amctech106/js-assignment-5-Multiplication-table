@@ -28,3 +28,21 @@ input {
 h3 {
   word-spacing: 25px;
 }
+
+@media (max-width:768) {
+  .main {
+  width: 60%;
+  height: 50vh;
+  box-shadow: 3px 3px 20px black;
+  background-color: #ffff;
+  border-radius: 20px;
+  margin: 60px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+  
+}
