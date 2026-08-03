@@ -43,7 +43,7 @@ h3 {
 
   .main {
     width: 80%;
-    height: 60vh;
+    height:fit-content;
     box-shadow: 3px 3px 20px black;
     background-color: #ffff;
     border-radius: 20px;
@@ -53,6 +53,7 @@ h3 {
     gap: 15px;
     justify-content: center;
     align-items: center;
+    padding: 10px;
   }
   button {
     width: 50%;
