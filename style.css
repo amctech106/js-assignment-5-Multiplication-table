@@ -30,6 +30,13 @@ h3 {
 }
 
 @media (max-width:360) {
+  
+  body {
+  background-color: #A5D6A7;
+  height:40vh ;
+  width: 100%;
+}
+  
   .main {
   width: 80%;
   height: 30vh;
