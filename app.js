@@ -10,6 +10,7 @@ btn.addEventListener("click", function (e) {
 
   if (isNaN(num)) {
     h3.textContent = "Enter a valid number";
+    return;
   }
   for (let i = 1; i <= 12; i++) {
     h3.innerHTML += `${i} x ${num} = ${num * i} <br>`;
