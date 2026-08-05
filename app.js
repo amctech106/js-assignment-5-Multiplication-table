@@ -15,4 +15,5 @@ btn.addEventListener("click", function (e) {
   for (let i = 1; i <= 12; i++) {
     h3.innerHTML += `${i} x ${num} = ${num * i} <br>`;
   }
+  inp.value=""
 });
